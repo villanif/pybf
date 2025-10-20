@@ -19,8 +19,8 @@
 import h5py
 import numpy as np
 
-from pybf.pybf.transducer import Transducer
-from pybf.pybf.hardware import Hardware
+from pybf.transducer import Transducer
+from pybf.hardware import Hardware
 
 class DataLoader:
     def __init__(self, path_to_dataset):

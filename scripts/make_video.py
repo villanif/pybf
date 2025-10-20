@@ -22,8 +22,8 @@ import cv2
 import h5py
 import numpy as np
 
-from pybf.pybf.io_interfaces import ImageLoader
-from pybf.pybf.visualization import log_compress
+from pybf.io_interfaces import ImageLoader
+from pybf.visualization import log_compress
 
 
 def make_video(dataset_file_path,

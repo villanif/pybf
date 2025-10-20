@@ -24,8 +24,8 @@ import sys
 path_to_lib = up(up(up(up(up(abspath(__file__))))))
 sys.path.insert(0, path_to_lib)
 
-from pybf.scripts.beamformer_cartesian import beamformer_cartesian
-from pybf.scripts.visualize_image_dataset import visualize_image_dataset
+from scripts.beamformer_cartesian import beamformer_cartesian
+from scripts.visualize_image_dataset import visualize_image_dataset
 
 if __name__ == '__main__':
 

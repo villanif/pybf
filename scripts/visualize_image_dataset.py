@@ -22,8 +22,8 @@ import numpy as np
 import sys
 from os.path import dirname, abspath
 
-from pybf.pybf.io_interfaces import ImageLoader
-from pybf.pybf.visualization import plot_image
+from pybf.io_interfaces import ImageLoader
+from pybf.visualization import plot_image
 
 def visualize_image_dataset(path_to_img_dataset,
                             save_path=None,

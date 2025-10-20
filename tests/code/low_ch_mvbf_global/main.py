@@ -25,12 +25,12 @@ import sys
 # %%
 path_to_lib = up(up(up(up(up(abspath(__file__))))))
 sys.path.insert(0, path_to_lib)
-from pybf.pybf.io_interfaces import DataLoader
-from pybf.scripts.beamformer_cartesian_realtime import BFCartesianRealTime
-from pybf.scripts.beamformer_global_mvbf import BFGlobalMVBF
-from pybf.pybf.image_settings import ImageSettings
-from pybf.pybf.visualization import plot_image
-from pybf.scripts.picmus_eval import PicmusEval
+from pybf.io_interfaces import DataLoader
+from scripts.beamformer_cartesian_realtime import BFCartesianRealTime
+from scripts.beamformer_global_mvbf import BFGlobalMVBF
+from pybf.image_settings import ImageSettings
+from pybf.visualization import plot_image
+from scripts.picmus_eval import PicmusEval
 
 
 # %%

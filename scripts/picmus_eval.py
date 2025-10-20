@@ -22,7 +22,7 @@ import matplotlib
 from matplotlib import colors, cm, pyplot as plt
 from matplotlib.patches import Rectangle, Circle
 
-from pybf.pybf.visualization import log_compress
+from pybf.visualization import log_compress
 
 import numpy as np
 
