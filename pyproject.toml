@@ -10,12 +10,22 @@ readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
     "h5py>=3.15.1",
+    "ipympl>=0.9.8",
     "jupyter>=1.1.1",
     "matplotlib>=3.10.7",
     "numba>=0.62.1",
     "plotly>=6.3.1",
     "scipy>=1.16.2",
     "taichi>=1.7.4",
+    "warp-lang>=1.9.1",
+]
+
+[project.optional-dependencies]
+gpu = [
+    "cupy>=10.0.0",  # GPU acceleration with CUDA
+]
+all = [
+    "cupy>=10.0.0",
 ]
 
 [tool.setuptools.packages.find]

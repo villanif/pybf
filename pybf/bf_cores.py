@@ -19,7 +19,15 @@ limitations under the License.
 
 import numpy as np
 from numba import jit, prange
-import cupy as cp
+
+# Try to import CuPy if available
+try:
+    import cupy as cp
+    CUPY_AVAILABLE = True
+except ImportError:
+    CUPY_AVAILABLE = False
+    cp = None
+
 import warp as wp
 # import taichi as ti
 # import taichi.math as tm
@@ -125,6 +133,13 @@ def delay_and_sum_cupy(rf_data_in, delays_idx, apod_weights=None):
     out : ndarray, shape (n_modes, n_points)
         Beamformed output on the host.
     """
+    if not CUPY_AVAILABLE:
+        raise ImportError(
+            "CuPy is not installed. Please install CuPy to use GPU-accelerated "
+            "delay-and-sum. You can install it with: pip install cupy-cuda11x or "
+            "pip install cupy-cuda12x (depending on your CUDA version)."
+        )
+    
     # Move inputs to GPU
     rf = cp.asarray(rf_data_in, dtype=cp.complex64)
     delays = cp.asarray(delays_idx, dtype=cp.int32)

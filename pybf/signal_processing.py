@@ -83,7 +83,7 @@ def filter_band_pass(data, f_sampling, f_low_cutoff, f_high_cutoff, trans_width,
     b = ss.remez(n_taps, 
                 [0, f_low_cutoff - trans_width, f_low_cutoff, f_high_cutoff, f_high_cutoff + trans_width, f_sampling/2],
                 [0, 1,  0], 
-                Hz=f_sampling, 
+                fs=f_sampling, 
                 maxiter=2500)
     a = 1
 
