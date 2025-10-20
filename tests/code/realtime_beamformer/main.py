@@ -16,29 +16,28 @@
    limitations under the License.
 """
 
-from os.path import abspath
-from os.path import dirname as up
 import numpy as np
 import sys
+from pathlib import Path
 
 # Insert path to pybf library to system path
-path_to_lib = up(up(up(up(up(abspath(__file__))))))
-sys.path.insert(0, path_to_lib)
+path_to_lib = Path(__file__).resolve().parents[3]
+sys.path.insert(0, str(path_to_lib))
 
-from pybf.scripts.beamformer_cartesian_realtime import BFCartesianRealTime
-from pybf.pybf.transducer import Transducer
-from pybf.pybf.image_settings import ImageSettings
-from pybf.pybf.visualization import plot_image
-
+from scripts.beamformer_cartesian_realtime import BFCartesianRealTime
+from scripts.beamformer_cartesian_realtime import BFCartesianRealTime
+from pybf.transducer import Transducer
+from pybf.image_settings import ImageSettings
+from pybf.visualization import plot_image
 if __name__ == '__main__':
 
     # Following dataset released under CC BY license (see data/README.md for details) 
-    path_to_dataset = path_to_lib + '/pybf/tests/data/sample_rf_data.csv'
+    path_to_dataset = path_to_lib / 'tests/data/sample_rf_data.csv'
     rf_data = np.genfromtxt(path_to_dataset, delimiter=',')
 
-    ### Specify Trancducer settings and create transducer object ###
+    ### Specify Transducer settings and create transducer object ###
 
-    # Transucer sttings
+    # Transducer settings
     F_CENTRAL = 5.2083 * 10 ** 6
     c = 12 * 10 ** 6
     X_ELEM = 192

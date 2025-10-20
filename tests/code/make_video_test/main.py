@@ -24,7 +24,7 @@ import sys
 path_to_lib = up(up(up(up(up(abspath(__file__))))))
 sys.path.insert(0, path_to_lib)
 
-from pybf.scripts.make_video import make_video
+from scripts.make_video import make_video
 
 if __name__ == '__main__':
 

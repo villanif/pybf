@@ -25,13 +25,13 @@ import sys
 path_to_lib = up(up(up(up(up(abspath(__file__))))))
 sys.path.insert(0, path_to_lib)
 
-from pybf.pybf.io_interfaces import DataLoader
-from pybf.scripts.beamformer_DAS_ref import BFCartesianReference
-from pybf.scripts.beamformer_mvbf_spatial_smooth import BFMVBFspatial
-from pybf.scripts.beamformer_mvbf_DCR import BFMVBFdcr
-from pybf.pybf.image_settings import ImageSettings
-from pybf.pybf.visualization import plot_image
-from pybf.scripts.picmus_eval import PicmusEval
+from pybf.io_interfaces import DataLoader
+from scripts.beamformer_DAS_ref import BFCartesianReference
+from scripts.beamformer_mvbf_spatial_smooth import BFMVBFspatial
+from scripts.beamformer_mvbf_DCR import BFMVBFdcr
+from pybf.image_settings import ImageSettings
+from pybf.visualization import plot_image
+from scripts.picmus_eval import PicmusEval
 
 dataset_path_contrast = path_to_lib + '/pybf/tests/data/Picmus/contrast_speckle/rf_dataset.hdf5'
 
